@@ -23,12 +23,10 @@ export const works: Work[] = [
   site("jee-society", "JEE Society", "Student portal for JEE aspirants"),
   site("aidp", "AIDP", "Architecture review and decision platform"),
   site("a-star-coaching", "A Star Teaching", "Live classes and coaching portal"),
-  site("calendia", "Calendia", "Booking platform and website builder"),
   site("jee-society-careers", "JEE Society Careers", "Hiring site for an edtech startup"),
   site("maa-kamakhya", "Maa Kamakhya Hardware", "Architectural hardware storefront", undefined, "mkh.png"),
   site("panini8", "Panini8", "Olympiad practice and mastery platform"),
   site("syamabala", "Syamabala", "Learning software for gifted students"),
-  site("buildlabs", "Build Labs", "Portfolio site for a product design studio"),
 ];
 
 export const workBySlug = (slug: string) => {

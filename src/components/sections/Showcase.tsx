@@ -3,8 +3,8 @@ import { workBySlug, type Work } from "@/content/works";
 import { PhoneGroup } from "@/components/ui/IPhone";
 
 const rows: Work[][] = [
-  ["jee-society", "calendia", "panini8", "maa-kamakhya", "buildlabs"],
-  ["aidp", "a-star-coaching", "syamabala", "jee-society-careers"],
+  ["jee-society", "panini8", "maa-kamakhya", "syamabala"],
+  ["aidp", "a-star-coaching", "jee-society-careers"],
 ].map((row) => row.map(workBySlug));
 
 function Tile({ work, hidden }: { work: Work; hidden?: boolean }) {
